@@ -38,7 +38,20 @@ This case study will document the business concept, the work completed by the gr
 - [View the shared Thrill Pass repository](https://github.com/ezinneorekie266/is117-thrillpass)
 - [Read my Competitor and Reference Website Analysis](https://github.com/ezinneorekie266/is117-thrillpass/blob/main/docs/research/competitor-analysis.md)
 
-My individual contribution: I researched and compared three digital platforms for Thrill Pass: GetYourGuide and Viator as direct marketplaces for tours, activities, and experiences, and Groupon as an adjacent reference for local activities and promotional offers. I documented and reviewed the research using official sources, including GetYourGuide’s Spring Release 2026 press-center article and official Viator and Groupon pages accessed November 15, 2026. I also coordinated peer feedback and verification. The research focused initially on New Jersey and nearby New York and was based on website observations and published information; it did not include customer interviews, usability testing, or actual bookings.
+### My Individual Contribution
+
+**My role: Competitor and reference-platform research.**
+
+I independently researched and compared three digital platforms for Thrill Pass:
+
+- **GetYourGuide and Viator:** Direct marketplaces for tours, activities, and experiences.
+- **Groupon:** An adjacent reference for local activities and promotional offers.
+
+I documented and reviewed the findings using official sources, including GetYourGuide's Spring Release 2026 article and official Viator and Groupon pages accessed November 15, 2026.
+
+I also coordinated peer feedback and verification. The research initially focused on New Jersey and nearby New York.
+
+**Scope of my work:** This contribution involved website research, comparison, and documentation. It did not include customer interviews, usability testing, or actual bookings.
 
 
 ### 3. Professional Portfolio Website
@@ -55,14 +68,15 @@ The project demonstrates my developing skills in website organization, documenta
 
 ## Résumé
 
-**Status:** Draft planned; not yet published.
+**Status:** Available for viewing and download.
 
-A résumé will be added to provide a concise overview of my education, experience, skills, and selected projects.
+[View or download my IT résumé (PDF)](https://eo266.github.io/is117-portfolio-ezinne/Ezinne_Amaka_Orekie_Resume_Updated_2027.pdf)
+
 
 ## Professional Profiles
 
 - [My GitHub profile](https://github.com/eo266)
-- LinkedIn profile: To be added after verification.
+- [My LinkedIn profile](https://www.linkedin.com/in/ezinne-orekie-56193929b/)
 
 ## My Role and Use of AI
 
@@ -74,5 +88,4 @@ AI assistance supported the process; it does not replace my responsibility for t
 
 ## Next Steps
 
-I plan to add the résumé, verify my LinkedIn profile link, document my individual Thrill Pass contributions, and continue improving both portfolio layouts.
-
+My next steps are to verify my LinkedIn profile link and continue improving both portfolio layouts.

@@ -111,3 +111,32 @@ I personally opened and reviewed the three official brand articles listed above.
 My observations focused on how each source presented T-shirt design, brand identity, cultural references, and personal expression.
 
 This research was based on published brand information and website observations. It did not include customer interviews, garment purchases, material-quality testing, formal usability testing, or actual sales data. The findings therefore represent observations of published brand sources rather than direct customer or product testing.
+
+
+## 5. Development and Testing Record
+
+### Build A: Expressive Storefront
+
+**Development:**
+
+Build A was developed to introduce the Thread & Story brand through a more expressive storefront. It includes product presentation, a shirt-size selector, and a demo shopping bag. The design emphasizes the brand identity and the tagline, "Same Shirt. Different Story."
+
+**Testing:**
+
+I tested the shopping bag by selecting Medium and adding two items. I then emptied the bag and refreshed the page. The bag remained empty after reloading. This confirmed that the basic shopping-bag interactions worked as expected. Build A does not include the demo checkout or order-history functionality available in Build B.
+
+### Build B: Ordering-Focused Storefront
+
+**Development:**
+
+Build B was developed to provide a more complete shopping experience. It includes size selection, quantity selection from 1 to 10, automatic price calculation, a demo checkout process, and order history saved using local storage.
+
+**Testing:**
+
+I tested the ordering process by selecting Medium and entering a quantity of 2. The total updated to $56. I placed a demo order and received order reference TS-48747859. After refreshing the page, the order remained available in the order history.
+
+I also tested the quantity limit by entering 11. The site displayed a message asking for a quantity between 1 and 10. I tested the size requirement by attempting to order without selecting a size, and the site displayed a message asking me to select a shirt size.
+
+### Development Decision
+
+Build B was selected as the preferred version for launch because it provides a more complete ordering process and allows customers to retrieve their order history after refreshing the page. Build A communicates the brand story more expressively, while Build B prioritizes shopping functionality. The development process helped identify the value of combining clear brand storytelling with a straightforward customer experience.
