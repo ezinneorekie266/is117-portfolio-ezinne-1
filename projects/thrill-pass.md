@@ -58,3 +58,5 @@ We would like to collect feedback from additional users, improve the booking exp
 **AI Assistance:** ChatGPT assisted with reviewing the usability improvement, explaining the code-editing process, and preparing project documentation. The team reviewed and tested the changes.
 
 **Important:** The activities and booking requests are demonstrations only. No real booking or payment is processed.
+
+Portfolio article updated for final project deployment.
